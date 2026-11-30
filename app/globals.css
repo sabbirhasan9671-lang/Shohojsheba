@@ -1,0 +1,17 @@
+:root{--bg:#F5F7FB;--sf:#fff;--tx:#19283D;--mu:#68778C;--bd:#DCE3EE;--navy:#102D55}
+@media(prefers-color-scheme:dark){:root{--bg:#0C1626;--sf:#14233A;--tx:#E6ECF5;--mu:#9AA9BE;--bd:#27395A}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 "Hind Siliguri",Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}.w{max-width:1100px;margin:0 auto;padding:0 16px}
+header{background:var(--sf);border-bottom:1px solid var(--bd);position:sticky;top:0;z-index:10}
+header .w{display:flex;gap:8px 16px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+header b{font-size:20px;flex:1}nav{display:flex;gap:4px;overflow-x:auto;flex:0 0 100%}nav a{padding:8px 14px;border-radius:99px;white-space:nowrap;color:var(--mu)}
+@media(min-width:800px){nav{flex:0 1 auto}header b{flex:0}}
+.hero{background:linear-gradient(135deg,#0B2244,#102D55 50%,#1d4aa8);color:#fff;padding:44px 0}.hero h1{margin:0 0 8px;font-size:clamp(26px,5vw,40px)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{background:var(--sf);border:1px solid var(--bd);border-top:4px solid var(--ac,#2864E8);border-radius:16px;padding:16px;display:block}
+.card small,.mu{color:var(--mu)}.box{background:var(--sf);border:1px solid var(--bd);border-radius:16px;padding:16px;margin:14px 0}
+.note{background:#F5B30126;border:1px solid #F5B301;border-radius:12px;padding:10px 14px;margin:12px 0;font-size:14px}
+.btn{display:inline-block;background:var(--ac,#2864E8);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;cursor:pointer}
+input,select,textarea{width:100%;font:inherit;padding:8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx)}textarea{font-family:monospace;font-size:13px}
+label{display:block;margin:10px 0 4px;font-weight:600}table{width:100%;border-collapse:collapse}td,th{padding:8px;border-bottom:1px solid var(--bd);text-align:left}
+footer{margin:40px 0;color:var(--mu);font-size:14px}.ck{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--bd)}
